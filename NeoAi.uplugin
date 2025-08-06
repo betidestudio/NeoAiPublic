@@ -1,0 +1,29 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.0.6",
+	"FriendlyName": "NeoAi",
+	"Description": "AI-powered development tools for Unreal Engine with auto-updater support",
+	"Category": "Developer Tools",
+	"CreatedBy": "Betide Studio Private Limited",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "5.6.0",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "NeoAi",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "NeoAiChat",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}

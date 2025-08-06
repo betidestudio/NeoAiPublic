@@ -1,0 +1,8 @@
+{
+	"BuildId": "43139311",
+	"Modules": 
+	{
+		"NeoAi": "UnrealEditor-NeoAi.dll",
+		"NeoAiChat": "UnrealEditor-NeoAiChat.dll"
+	}
+}
