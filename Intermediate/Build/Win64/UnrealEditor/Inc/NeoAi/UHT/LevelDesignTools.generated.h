@@ -17,7 +17,7 @@
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
 // ********** Begin ScriptStruct FRelativeActorData ************************************************
-#define FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h_14_GENERATED_BODY \
+#define FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h_14_GENERATED_BODY \
 	friend struct Z_Construct_UScriptStruct_FRelativeActorData_Statics; \
 	NEOAI_API static class UScriptStruct* StaticStruct();
 
@@ -26,6 +26,6 @@ struct FRelativeActorData;
 // ********** End ScriptStruct FRelativeActorData **************************************************
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h
+#define CURRENT_FILE_ID FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h
 
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

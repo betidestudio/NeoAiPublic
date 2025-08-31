@@ -19,7 +19,7 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 // ********** Begin Class UNeoAiToolRegistry *******************************************************
 NEOAI_API UClass* Z_Construct_UClass_UNeoAiToolRegistry_NoRegister();
 
-#define FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_15_INCLASS_NO_PURE_DECLS \
+#define FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_15_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUNeoAiToolRegistry(); \
 	friend struct Z_Construct_UClass_UNeoAiToolRegistry_Statics; \
@@ -30,7 +30,7 @@ public: \
 	DECLARE_SERIALIZER(UNeoAiToolRegistry)
 
 
-#define FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_15_ENHANCED_CONSTRUCTORS \
+#define FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_15_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UNeoAiToolRegistry(); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -42,12 +42,12 @@ public: \
 	NO_API virtual ~UNeoAiToolRegistry();
 
 
-#define FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_12_PROLOG
-#define FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_15_GENERATED_BODY \
+#define FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_12_PROLOG
+#define FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_15_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_15_INCLASS_NO_PURE_DECLS \
-	FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_15_ENHANCED_CONSTRUCTORS \
+	FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_15_INCLASS_NO_PURE_DECLS \
+	FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_15_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -57,6 +57,6 @@ class UNeoAiToolRegistry;
 // ********** End Class UNeoAiToolRegistry *********************************************************
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h
+#define CURRENT_FILE_ID FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h
 
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

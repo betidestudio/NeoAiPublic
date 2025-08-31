@@ -395,7 +395,7 @@ UScriptStruct* Z_Construct_UScriptStruct_FScannedAssetInfo()
 // ********** End ScriptStruct FScannedAssetInfo ***************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h__Script_NeoAi_Statics
+struct Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h__Script_NeoAi_Statics
 {
 	static constexpr FStructRegisterCompiledInInfo ScriptStructInfo[] = {
 		{ FFieldInfo::StaticStruct, Z_Construct_UScriptStruct_FFieldInfo_Statics::NewStructOps, TEXT("FieldInfo"), &Z_Registration_Info_UScriptStruct_FFieldInfo, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FFieldInfo), 2118356919U) },
@@ -404,9 +404,9 @@ struct Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi
 		{ FScannedAssetInfo::StaticStruct, Z_Construct_UScriptStruct_FScannedAssetInfo_Statics::NewStructOps, TEXT("ScannedAssetInfo"), &Z_Registration_Info_UScriptStruct_FScannedAssetInfo, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FScannedAssetInfo), 1462876276U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h__Script_NeoAi_2687290930(TEXT("/Script/NeoAi"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h__Script_NeoAi_2687290930(TEXT("/Script/NeoAi"),
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h__Script_NeoAi_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h__Script_NeoAi_Statics::ScriptStructInfo),
+	Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h__Script_NeoAi_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h__Script_NeoAi_Statics::ScriptStructInfo),
 	nullptr, 0);
 // ********** End Registration *********************************************************************
 

@@ -17,12 +17,20 @@
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
 // ********** Begin Class UNeoAiWebInterface *******************************************************
-#define FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_54_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_55_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execOnApiError); \
 	DECLARE_FUNCTION(execOnAllConversationsDeleted); \
 	DECLARE_FUNCTION(execOnConversationDeleted); \
 	DECLARE_FUNCTION(execOnConversationMessagesLoaded); \
 	DECLARE_FUNCTION(execOnConversationsLoaded); \
+	DECLARE_FUNCTION(execSendTool); \
+	DECLARE_FUNCTION(execIsInUnrealEngine); \
+	DECLARE_FUNCTION(execSendMessageToAPI); \
+	DECLARE_FUNCTION(execGetPluginVersion); \
+	DECLARE_FUNCTION(execSetProjectId); \
+	DECLARE_FUNCTION(execSetApiKey); \
+	DECLARE_FUNCTION(execGetApiKeyAndProject); \
+	DECLARE_FUNCTION(execGetApiKey); \
 	DECLARE_FUNCTION(execOpenExternalUrl); \
 	DECLARE_FUNCTION(execLoadSetting); \
 	DECLARE_FUNCTION(execSaveSetting); \
@@ -30,6 +38,8 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 	DECLARE_FUNCTION(execExtractBlueprintData); \
 	DECLARE_FUNCTION(execFocusBlueprint); \
 	DECLARE_FUNCTION(execFocusNode); \
+	DECLARE_FUNCTION(execGatherSmartContext); \
+	DECLARE_FUNCTION(execOpenContextMenu); \
 	DECLARE_FUNCTION(execGetBlueprintsCallback); \
 	DECLARE_FUNCTION(execGetBlueprints); \
 	DECLARE_FUNCTION(execOpenBlueprint); \
@@ -54,7 +64,7 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
 NEOAICHAT_API UClass* Z_Construct_UClass_UNeoAiWebInterface_NoRegister();
 
-#define FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_54_INCLASS_NO_PURE_DECLS \
+#define FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_55_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesUNeoAiWebInterface(); \
 	friend struct Z_Construct_UClass_UNeoAiWebInterface_Statics; \
@@ -65,7 +75,7 @@ public: \
 	DECLARE_SERIALIZER(UNeoAiWebInterface)
 
 
-#define FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_54_ENHANCED_CONSTRUCTORS \
+#define FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_55_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API UNeoAiWebInterface(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 	/** Deleted move- and copy-constructors, should never be used */ \
@@ -77,13 +87,13 @@ public: \
 	NO_API virtual ~UNeoAiWebInterface();
 
 
-#define FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_51_PROLOG
-#define FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_54_GENERATED_BODY \
+#define FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_52_PROLOG
+#define FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_55_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_54_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_54_INCLASS_NO_PURE_DECLS \
-	FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_54_ENHANCED_CONSTRUCTORS \
+	FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_55_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_55_INCLASS_NO_PURE_DECLS \
+	FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_55_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -93,7 +103,7 @@ class UNeoAiWebInterface;
 // ********** End Class UNeoAiWebInterface *********************************************************
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h
+#define CURRENT_FILE_ID FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h
 
 // ********** Begin Enum EAgentType ****************************************************************
 #define FOREACH_ENUM_EAGENTTYPE(op) \
@@ -116,6 +126,7 @@ class UNeoAiWebInterface;
 	op(EAgentType::EditorPreferences) \
 	op(EAgentType::AnimationGeneration) \
 	op(EAgentType::AnimationBlueprint) \
+	op(EAgentType::Animation) \
 	op(EAgentType::Niagara) \
 	op(EAgentType::Sound) \
 	op(EAgentType::Cinematics) \

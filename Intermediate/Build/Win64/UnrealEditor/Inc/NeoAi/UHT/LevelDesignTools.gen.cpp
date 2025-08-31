@@ -112,15 +112,15 @@ UScriptStruct* Z_Construct_UScriptStruct_FRelativeActorData()
 // ********** End ScriptStruct FRelativeActorData **************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h__Script_NeoAi_Statics
+struct Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h__Script_NeoAi_Statics
 {
 	static constexpr FStructRegisterCompiledInInfo ScriptStructInfo[] = {
 		{ FRelativeActorData::StaticStruct, Z_Construct_UScriptStruct_FRelativeActorData_Statics::NewStructOps, TEXT("RelativeActorData"), &Z_Registration_Info_UScriptStruct_FRelativeActorData, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FRelativeActorData), 1201161091U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h__Script_NeoAi_2989546975(TEXT("/Script/NeoAi"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h__Script_NeoAi_2989546975(TEXT("/Script/NeoAi"),
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h__Script_NeoAi_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h__Script_NeoAi_Statics::ScriptStructInfo),
+	Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h__Script_NeoAi_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h__Script_NeoAi_Statics::ScriptStructInfo),
 	nullptr, 0);
 // ********** End Registration *********************************************************************
 

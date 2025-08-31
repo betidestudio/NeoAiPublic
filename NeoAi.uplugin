@@ -1,9 +1,9 @@
 {
 	"FileVersion": 3,
 	"Version": 1,
-	"VersionName": "0.0.6",
+	"VersionName": "0.1",
 	"FriendlyName": "NeoAi",
-	"Description": "AI-powered development tools for Unreal Engine with auto-updater support",
+	"Description": "AI-powered development tools for Unreal Engine with auto-updater support - TEST RELEASE",
 	"Category": "Developer Tools",
 	"CreatedBy": "Betide Studio Private Limited",
 	"CreatedByURL": "",

@@ -7,10 +7,10 @@ public class NeoAi : ModuleRules
 	public NeoAi(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = ModuleRules.PCHUsageMode.UseExplicitOrSharedPCHs;
-		bUsePrecompiled=true;
+		
 		// For binary plugin packaging - precompile for any target platform
 		PrecompileForTargets = PrecompileTargetsType.Any;
-		
+		bUsePrecompiled=true;
 		PublicIncludePaths.AddRange(
 			new string[] {
 				// ... add public include paths required here ...
@@ -29,7 +29,7 @@ public class NeoAi : ModuleRules
 			new string[]
 			{
 				"Core",
-				"WebSockets", "BlueprintGraph",
+				"WebSockets", "BlueprintGraph", "UMGEditor", "GameProjectGeneration", "AIModule", "AIModule",
 				// ... add other public dependencies that you statically link with here ...
 			}
 			);
@@ -63,7 +63,7 @@ public class NeoAi : ModuleRules
 				"AIModule",
 				"GameplayTasks",
 				"AssetTools",
-				"MaterialEditor",
+				"MaterialEditor", "AnimGraph", "LiveCoding",
 				// ... add private dependencies that you statically link with here ...	
 			}
 			);

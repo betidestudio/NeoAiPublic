@@ -6,6 +6,7 @@
 
 #include "UObject/GeneratedCppIncludes.h"
 #include "NeoAiSettings.h"
+#include "Tools/Blueprint/NodeTools/GraphCleanupTools.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
@@ -15,6 +16,7 @@ void EmptyLinkFunctionForGeneratedCodeNeoAiSettings() {}
 DEVELOPERSETTINGS_API UClass* Z_Construct_UClass_UDeveloperSettings();
 NEOAI_API UClass* Z_Construct_UClass_UNeoAiSettings();
 NEOAI_API UClass* Z_Construct_UClass_UNeoAiSettings_NoRegister();
+NEOAI_API UScriptStruct* Z_Construct_UScriptStruct_FGraphCleanupSettings();
 UPackage* Z_Construct_UPackage__Script_NeoAi();
 // ********** End Cross Module References **********************************************************
 
@@ -61,6 +63,53 @@ DEFINE_FUNCTION(UNeoAiSettings::execGetConnectionURL)
 	P_NATIVE_END;
 }
 // ********** End Class UNeoAiSettings Function GetConnectionURL ***********************************
+
+// ********** Begin Class UNeoAiSettings Function GetGraphCleanupSettings **************************
+struct Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings_Statics
+{
+	struct NeoAiSettings_eventGetGraphCleanupSettings_Parms
+	{
+		FGraphCleanupSettings ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Category", "Graph Cleanup" },
+		{ "Comment", "/** Get the graph cleanup settings */" },
+		{ "ModuleRelativePath", "Public/NeoAiSettings.h" },
+		{ "ToolTip", "Get the graph cleanup settings" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ReturnValue_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStructPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStructPropertyParams Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000008000582, UECodeGen_Private::EPropertyGenFlags::Struct, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(NeoAiSettings_eventGetGraphCleanupSettings_Parms, ReturnValue), Z_Construct_UScriptStruct_FGraphCleanupSettings, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ReturnValue_MetaData), NewProp_ReturnValue_MetaData) }; // 1521940105
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiSettings, nullptr, "GetGraphCleanupSettings", Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings_Statics::NeoAiSettings_eventGetGraphCleanupSettings_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x54020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings_Statics::NeoAiSettings_eventGetGraphCleanupSettings_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UNeoAiSettings::execGetGraphCleanupSettings)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(FGraphCleanupSettings*)Z_Param__Result=P_THIS->GetGraphCleanupSettings();
+	P_NATIVE_END;
+}
+// ********** End Class UNeoAiSettings Function GetGraphCleanupSettings ****************************
 
 // ********** Begin Class UNeoAiSettings Function GetHttpBaseURL ***********************************
 struct Z_Construct_UFunction_UNeoAiSettings_GetHttpBaseURL_Statics
@@ -112,6 +161,7 @@ void UNeoAiSettings::StaticRegisterNativesUNeoAiSettings()
 	UClass* Class = UNeoAiSettings::StaticClass();
 	static const FNameNativePtrPair Funcs[] = {
 		{ "GetConnectionURL", &UNeoAiSettings::execGetConnectionURL },
+		{ "GetGraphCleanupSettings", &UNeoAiSettings::execGetGraphCleanupSettings },
 		{ "GetHttpBaseURL", &UNeoAiSettings::execGetHttpBaseURL },
 	};
 	FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
@@ -176,15 +226,23 @@ struct Z_Construct_UClass_UNeoAiSettings_Statics
 		{ "ModuleRelativePath", "Public/NeoAiSettings.h" },
 		{ "ToolTip", "When enabled, unused nodes will be automatically deleted during blueprint compilation. This action cannot be undone." },
 	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_GraphCleanupSettings_MetaData[] = {
+		{ "Category", "Graph Cleanup" },
+		{ "DisplayName", "Graph Cleanup Settings" },
+		{ "ModuleRelativePath", "Public/NeoAiSettings.h" },
+		{ "ToolTip", "Settings for automatic graph cleanup and formatting after pin connections" },
+	};
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FStrPropertyParams NewProp_ProjectID;
 	static const UECodeGen_Private::FStrPropertyParams NewProp_ApiKey;
 	static void NewProp_bDeleteUnusedNodesOnCompile_SetBit(void* Obj);
 	static const UECodeGen_Private::FBoolPropertyParams NewProp_bDeleteUnusedNodesOnCompile;
+	static const UECodeGen_Private::FStructPropertyParams NewProp_GraphCleanupSettings;
 	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
 		{ &Z_Construct_UFunction_UNeoAiSettings_GetConnectionURL, "GetConnectionURL" }, // 3368274379
+		{ &Z_Construct_UFunction_UNeoAiSettings_GetGraphCleanupSettings, "GetGraphCleanupSettings" }, // 620071875
 		{ &Z_Construct_UFunction_UNeoAiSettings_GetHttpBaseURL, "GetHttpBaseURL" }, // 3249713035
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
@@ -200,10 +258,12 @@ void Z_Construct_UClass_UNeoAiSettings_Statics::NewProp_bDeleteUnusedNodesOnComp
 	((UNeoAiSettings*)Obj)->bDeleteUnusedNodesOnCompile = 1;
 }
 const UECodeGen_Private::FBoolPropertyParams Z_Construct_UClass_UNeoAiSettings_Statics::NewProp_bDeleteUnusedNodesOnCompile = { "bDeleteUnusedNodesOnCompile", nullptr, (EPropertyFlags)0x0010000000004001, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(UNeoAiSettings), &Z_Construct_UClass_UNeoAiSettings_Statics::NewProp_bDeleteUnusedNodesOnCompile_SetBit, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_bDeleteUnusedNodesOnCompile_MetaData), NewProp_bDeleteUnusedNodesOnCompile_MetaData) };
+const UECodeGen_Private::FStructPropertyParams Z_Construct_UClass_UNeoAiSettings_Statics::NewProp_GraphCleanupSettings = { "GraphCleanupSettings", nullptr, (EPropertyFlags)0x0010000000004001, UECodeGen_Private::EPropertyGenFlags::Struct, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(UNeoAiSettings, GraphCleanupSettings), Z_Construct_UScriptStruct_FGraphCleanupSettings, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_GraphCleanupSettings_MetaData), NewProp_GraphCleanupSettings_MetaData) }; // 1521940105
 const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_UNeoAiSettings_Statics::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UNeoAiSettings_Statics::NewProp_ProjectID,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UNeoAiSettings_Statics::NewProp_ApiKey,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UNeoAiSettings_Statics::NewProp_bDeleteUnusedNodesOnCompile,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_UNeoAiSettings_Statics::NewProp_GraphCleanupSettings,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_UNeoAiSettings_Statics::PropPointers) < 2048);
 UObject* (*const Z_Construct_UClass_UNeoAiSettings_Statics::DependentSingletons[])() = {
@@ -239,14 +299,14 @@ UNeoAiSettings::~UNeoAiSettings() {}
 // ********** End Class UNeoAiSettings *************************************************************
 
 // ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_NeoAiSettings_h__Script_NeoAi_Statics
+struct Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_NeoAiSettings_h__Script_NeoAi_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UNeoAiSettings, UNeoAiSettings::StaticClass, TEXT("UNeoAiSettings"), &Z_Registration_Info_UClass_UNeoAiSettings, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UNeoAiSettings), 3889232695U) },
+		{ Z_Construct_UClass_UNeoAiSettings, UNeoAiSettings::StaticClass, TEXT("UNeoAiSettings"), &Z_Registration_Info_UClass_UNeoAiSettings, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UNeoAiSettings), 3270343226U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_NeoAiSettings_h__Script_NeoAi_1478829341(TEXT("/Script/NeoAi"),
-	Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_NeoAiSettings_h__Script_NeoAi_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_NeoAiSettings_h__Script_NeoAi_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_NeoAiSettings_h__Script_NeoAi_1301758274(TEXT("/Script/NeoAi"),
+	Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_NeoAiSettings_h__Script_NeoAi_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_6_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_NeoAiSettings_h__Script_NeoAi_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
 // ********** End Registration *********************************************************************

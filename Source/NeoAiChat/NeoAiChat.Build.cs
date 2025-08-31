@@ -7,10 +7,10 @@ public class NeoAiChat : ModuleRules
 	public NeoAiChat(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = ModuleRules.PCHUsageMode.UseExplicitOrSharedPCHs;
-		bUsePrecompiled=true;
+		
 		// For binary plugin packaging - precompile for any target platform
 		PrecompileForTargets = PrecompileTargetsType.Any;
-		
+		bUsePrecompiled=true;
 		PublicDependencyModuleNames.AddRange(
 			new string[]
 			{
@@ -45,7 +45,13 @@ public class NeoAiChat : ModuleRules
 				"KismetCompiler",
 				"GraphEditor",
 				"Kismet",
+				"KismetWidgets",
 				"AssetRegistry",
+				"AIModule",
+				"GameplayTasks",
+				"AnimGraph",
+				"MaterialEditor",
+				"EnhancedInput",
 			}
 		);
 	}
