@@ -5,28 +5,30 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Tools/Level/LevelDesignTools.h"
-
+#include "NeoAi/Public/Tools/Level/LevelDesignTools.h"
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
-
 void EmptyLinkFunctionForGeneratedCodeLevelDesignTools() {}
 
-// ********** Begin Cross Module References ********************************************************
+// Begin Cross Module References
 COREUOBJECT_API UScriptStruct* Z_Construct_UScriptStruct_FRotator();
 COREUOBJECT_API UScriptStruct* Z_Construct_UScriptStruct_FVector();
 NEOAI_API UScriptStruct* Z_Construct_UScriptStruct_FRelativeActorData();
 UPackage* Z_Construct_UPackage__Script_NeoAi();
-// ********** End Cross Module References **********************************************************
+// End Cross Module References
 
-// ********** Begin ScriptStruct FRelativeActorData ************************************************
-static FStructRegistrationInfo Z_Registration_Info_UScriptStruct_FRelativeActorData;
+// Begin ScriptStruct FRelativeActorData
+static FStructRegistrationInfo Z_Registration_Info_UScriptStruct_RelativeActorData;
 class UScriptStruct* FRelativeActorData::StaticStruct()
 {
-	if (!Z_Registration_Info_UScriptStruct_FRelativeActorData.OuterSingleton)
+	if (!Z_Registration_Info_UScriptStruct_RelativeActorData.OuterSingleton)
 	{
-		Z_Registration_Info_UScriptStruct_FRelativeActorData.OuterSingleton = GetStaticStruct(Z_Construct_UScriptStruct_FRelativeActorData, (UObject*)Z_Construct_UPackage__Script_NeoAi(), TEXT("RelativeActorData"));
+		Z_Registration_Info_UScriptStruct_RelativeActorData.OuterSingleton = GetStaticStruct(Z_Construct_UScriptStruct_FRelativeActorData, (UObject*)Z_Construct_UPackage__Script_NeoAi(), TEXT("RelativeActorData"));
 	}
-	return Z_Registration_Info_UScriptStruct_FRelativeActorData.OuterSingleton;
+	return Z_Registration_Info_UScriptStruct_RelativeActorData.OuterSingleton;
+}
+template<> NEOAI_API UScriptStruct* StaticStruct<FRelativeActorData>()
+{
+	return FRelativeActorData::StaticStruct();
 }
 struct Z_Construct_UScriptStruct_FRelativeActorData_Statics
 {
@@ -103,25 +105,24 @@ const UECodeGen_Private::FStructParams Z_Construct_UScriptStruct_FRelativeActorD
 };
 UScriptStruct* Z_Construct_UScriptStruct_FRelativeActorData()
 {
-	if (!Z_Registration_Info_UScriptStruct_FRelativeActorData.InnerSingleton)
+	if (!Z_Registration_Info_UScriptStruct_RelativeActorData.InnerSingleton)
 	{
-		UECodeGen_Private::ConstructUScriptStruct(Z_Registration_Info_UScriptStruct_FRelativeActorData.InnerSingleton, Z_Construct_UScriptStruct_FRelativeActorData_Statics::StructParams);
+		UECodeGen_Private::ConstructUScriptStruct(Z_Registration_Info_UScriptStruct_RelativeActorData.InnerSingleton, Z_Construct_UScriptStruct_FRelativeActorData_Statics::StructParams);
 	}
-	return Z_Registration_Info_UScriptStruct_FRelativeActorData.InnerSingleton;
+	return Z_Registration_Info_UScriptStruct_RelativeActorData.InnerSingleton;
 }
-// ********** End ScriptStruct FRelativeActorData **************************************************
+// End ScriptStruct FRelativeActorData
 
-// ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h__Script_NeoAi_Statics
+// Begin Registration
+struct Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_5_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h_Statics
 {
 	static constexpr FStructRegisterCompiledInInfo ScriptStructInfo[] = {
-		{ FRelativeActorData::StaticStruct, Z_Construct_UScriptStruct_FRelativeActorData_Statics::NewStructOps, TEXT("RelativeActorData"), &Z_Registration_Info_UScriptStruct_FRelativeActorData, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FRelativeActorData), 1201161091U) },
+		{ FRelativeActorData::StaticStruct, Z_Construct_UScriptStruct_FRelativeActorData_Statics::NewStructOps, TEXT("RelativeActorData"), &Z_Registration_Info_UScriptStruct_RelativeActorData, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FRelativeActorData), 1166792262U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h__Script_NeoAi_2989546975(TEXT("/Script/NeoAi"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_5_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h_1256528587(TEXT("/Script/NeoAi"),
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h__Script_NeoAi_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h__Script_NeoAi_Statics::ScriptStructInfo),
+	Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_5_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_5_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_Level_LevelDesignTools_h_Statics::ScriptStructInfo),
 	nullptr, 0);
-// ********** End Registration *********************************************************************
-
+// End Registration
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
