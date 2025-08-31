@@ -29,7 +29,7 @@ public class NeoAi : ModuleRules
 			new string[]
 			{
 				"Core",
-				"WebSockets", "BlueprintGraph",
+				"WebSockets", "BlueprintGraph", "UMGEditor", "GameProjectGeneration", "AIModule", "AIModule",
 				// ... add other public dependencies that you statically link with here ...
 			}
 			);
@@ -63,7 +63,7 @@ public class NeoAi : ModuleRules
 				"AIModule",
 				"GameplayTasks",
 				"AssetTools",
-				"MaterialEditor",
+				"MaterialEditor", "AnimGraph", "LiveCoding",
 				// ... add private dependencies that you statically link with here ...	
 			}
 			);

@@ -45,7 +45,13 @@ public class NeoAiChat : ModuleRules
 				"KismetCompiler",
 				"GraphEditor",
 				"Kismet",
+				"KismetWidgets",
 				"AssetRegistry",
+				"AIModule",
+				"GameplayTasks",
+				"AnimGraph",
+				"MaterialEditor",
+				"EnhancedInput",
 			}
 		);
 	}

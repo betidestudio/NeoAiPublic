@@ -5,29 +5,31 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Tools/DataStructure/DataStructureToolsCore.h"
-
+#include "NeoAi/Public/Tools/DataStructure/DataStructureToolsCore.h"
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
-
 void EmptyLinkFunctionForGeneratedCodeDataStructureToolsCore() {}
 
-// ********** Begin Cross Module References ********************************************************
+// Begin Cross Module References
 NEOAI_API UScriptStruct* Z_Construct_UScriptStruct_FDataTableRowInfo();
 NEOAI_API UScriptStruct* Z_Construct_UScriptStruct_FEnumValueInfo();
 NEOAI_API UScriptStruct* Z_Construct_UScriptStruct_FFieldInfo();
 NEOAI_API UScriptStruct* Z_Construct_UScriptStruct_FScannedAssetInfo();
 UPackage* Z_Construct_UPackage__Script_NeoAi();
-// ********** End Cross Module References **********************************************************
+// End Cross Module References
 
-// ********** Begin ScriptStruct FFieldInfo ********************************************************
-static FStructRegistrationInfo Z_Registration_Info_UScriptStruct_FFieldInfo;
+// Begin ScriptStruct FFieldInfo
+static FStructRegistrationInfo Z_Registration_Info_UScriptStruct_FieldInfo;
 class UScriptStruct* FFieldInfo::StaticStruct()
 {
-	if (!Z_Registration_Info_UScriptStruct_FFieldInfo.OuterSingleton)
+	if (!Z_Registration_Info_UScriptStruct_FieldInfo.OuterSingleton)
 	{
-		Z_Registration_Info_UScriptStruct_FFieldInfo.OuterSingleton = GetStaticStruct(Z_Construct_UScriptStruct_FFieldInfo, (UObject*)Z_Construct_UPackage__Script_NeoAi(), TEXT("FieldInfo"));
+		Z_Registration_Info_UScriptStruct_FieldInfo.OuterSingleton = GetStaticStruct(Z_Construct_UScriptStruct_FFieldInfo, (UObject*)Z_Construct_UPackage__Script_NeoAi(), TEXT("FieldInfo"));
 	}
-	return Z_Registration_Info_UScriptStruct_FFieldInfo.OuterSingleton;
+	return Z_Registration_Info_UScriptStruct_FieldInfo.OuterSingleton;
+}
+template<> NEOAI_API UScriptStruct* StaticStruct<FFieldInfo>()
+{
+	return FFieldInfo::StaticStruct();
 }
 struct Z_Construct_UScriptStruct_FFieldInfo_Statics
 {
@@ -152,23 +154,27 @@ const UECodeGen_Private::FStructParams Z_Construct_UScriptStruct_FFieldInfo_Stat
 };
 UScriptStruct* Z_Construct_UScriptStruct_FFieldInfo()
 {
-	if (!Z_Registration_Info_UScriptStruct_FFieldInfo.InnerSingleton)
+	if (!Z_Registration_Info_UScriptStruct_FieldInfo.InnerSingleton)
 	{
-		UECodeGen_Private::ConstructUScriptStruct(Z_Registration_Info_UScriptStruct_FFieldInfo.InnerSingleton, Z_Construct_UScriptStruct_FFieldInfo_Statics::StructParams);
+		UECodeGen_Private::ConstructUScriptStruct(Z_Registration_Info_UScriptStruct_FieldInfo.InnerSingleton, Z_Construct_UScriptStruct_FFieldInfo_Statics::StructParams);
 	}
-	return Z_Registration_Info_UScriptStruct_FFieldInfo.InnerSingleton;
+	return Z_Registration_Info_UScriptStruct_FieldInfo.InnerSingleton;
 }
-// ********** End ScriptStruct FFieldInfo **********************************************************
+// End ScriptStruct FFieldInfo
 
-// ********** Begin ScriptStruct FEnumValueInfo ****************************************************
-static FStructRegistrationInfo Z_Registration_Info_UScriptStruct_FEnumValueInfo;
+// Begin ScriptStruct FEnumValueInfo
+static FStructRegistrationInfo Z_Registration_Info_UScriptStruct_EnumValueInfo;
 class UScriptStruct* FEnumValueInfo::StaticStruct()
 {
-	if (!Z_Registration_Info_UScriptStruct_FEnumValueInfo.OuterSingleton)
+	if (!Z_Registration_Info_UScriptStruct_EnumValueInfo.OuterSingleton)
 	{
-		Z_Registration_Info_UScriptStruct_FEnumValueInfo.OuterSingleton = GetStaticStruct(Z_Construct_UScriptStruct_FEnumValueInfo, (UObject*)Z_Construct_UPackage__Script_NeoAi(), TEXT("EnumValueInfo"));
+		Z_Registration_Info_UScriptStruct_EnumValueInfo.OuterSingleton = GetStaticStruct(Z_Construct_UScriptStruct_FEnumValueInfo, (UObject*)Z_Construct_UPackage__Script_NeoAi(), TEXT("EnumValueInfo"));
 	}
-	return Z_Registration_Info_UScriptStruct_FEnumValueInfo.OuterSingleton;
+	return Z_Registration_Info_UScriptStruct_EnumValueInfo.OuterSingleton;
+}
+template<> NEOAI_API UScriptStruct* StaticStruct<FEnumValueInfo>()
+{
+	return FEnumValueInfo::StaticStruct();
 }
 struct Z_Construct_UScriptStruct_FEnumValueInfo_Statics
 {
@@ -228,23 +234,27 @@ const UECodeGen_Private::FStructParams Z_Construct_UScriptStruct_FEnumValueInfo_
 };
 UScriptStruct* Z_Construct_UScriptStruct_FEnumValueInfo()
 {
-	if (!Z_Registration_Info_UScriptStruct_FEnumValueInfo.InnerSingleton)
+	if (!Z_Registration_Info_UScriptStruct_EnumValueInfo.InnerSingleton)
 	{
-		UECodeGen_Private::ConstructUScriptStruct(Z_Registration_Info_UScriptStruct_FEnumValueInfo.InnerSingleton, Z_Construct_UScriptStruct_FEnumValueInfo_Statics::StructParams);
+		UECodeGen_Private::ConstructUScriptStruct(Z_Registration_Info_UScriptStruct_EnumValueInfo.InnerSingleton, Z_Construct_UScriptStruct_FEnumValueInfo_Statics::StructParams);
 	}
-	return Z_Registration_Info_UScriptStruct_FEnumValueInfo.InnerSingleton;
+	return Z_Registration_Info_UScriptStruct_EnumValueInfo.InnerSingleton;
 }
-// ********** End ScriptStruct FEnumValueInfo ******************************************************
+// End ScriptStruct FEnumValueInfo
 
-// ********** Begin ScriptStruct FDataTableRowInfo *************************************************
-static FStructRegistrationInfo Z_Registration_Info_UScriptStruct_FDataTableRowInfo;
+// Begin ScriptStruct FDataTableRowInfo
+static FStructRegistrationInfo Z_Registration_Info_UScriptStruct_DataTableRowInfo;
 class UScriptStruct* FDataTableRowInfo::StaticStruct()
 {
-	if (!Z_Registration_Info_UScriptStruct_FDataTableRowInfo.OuterSingleton)
+	if (!Z_Registration_Info_UScriptStruct_DataTableRowInfo.OuterSingleton)
 	{
-		Z_Registration_Info_UScriptStruct_FDataTableRowInfo.OuterSingleton = GetStaticStruct(Z_Construct_UScriptStruct_FDataTableRowInfo, (UObject*)Z_Construct_UPackage__Script_NeoAi(), TEXT("DataTableRowInfo"));
+		Z_Registration_Info_UScriptStruct_DataTableRowInfo.OuterSingleton = GetStaticStruct(Z_Construct_UScriptStruct_FDataTableRowInfo, (UObject*)Z_Construct_UPackage__Script_NeoAi(), TEXT("DataTableRowInfo"));
 	}
-	return Z_Registration_Info_UScriptStruct_FDataTableRowInfo.OuterSingleton;
+	return Z_Registration_Info_UScriptStruct_DataTableRowInfo.OuterSingleton;
+}
+template<> NEOAI_API UScriptStruct* StaticStruct<FDataTableRowInfo>()
+{
+	return FDataTableRowInfo::StaticStruct();
 }
 struct Z_Construct_UScriptStruct_FDataTableRowInfo_Statics
 {
@@ -298,23 +308,27 @@ const UECodeGen_Private::FStructParams Z_Construct_UScriptStruct_FDataTableRowIn
 };
 UScriptStruct* Z_Construct_UScriptStruct_FDataTableRowInfo()
 {
-	if (!Z_Registration_Info_UScriptStruct_FDataTableRowInfo.InnerSingleton)
+	if (!Z_Registration_Info_UScriptStruct_DataTableRowInfo.InnerSingleton)
 	{
-		UECodeGen_Private::ConstructUScriptStruct(Z_Registration_Info_UScriptStruct_FDataTableRowInfo.InnerSingleton, Z_Construct_UScriptStruct_FDataTableRowInfo_Statics::StructParams);
+		UECodeGen_Private::ConstructUScriptStruct(Z_Registration_Info_UScriptStruct_DataTableRowInfo.InnerSingleton, Z_Construct_UScriptStruct_FDataTableRowInfo_Statics::StructParams);
 	}
-	return Z_Registration_Info_UScriptStruct_FDataTableRowInfo.InnerSingleton;
+	return Z_Registration_Info_UScriptStruct_DataTableRowInfo.InnerSingleton;
 }
-// ********** End ScriptStruct FDataTableRowInfo ***************************************************
+// End ScriptStruct FDataTableRowInfo
 
-// ********** Begin ScriptStruct FScannedAssetInfo *************************************************
-static FStructRegistrationInfo Z_Registration_Info_UScriptStruct_FScannedAssetInfo;
+// Begin ScriptStruct FScannedAssetInfo
+static FStructRegistrationInfo Z_Registration_Info_UScriptStruct_ScannedAssetInfo;
 class UScriptStruct* FScannedAssetInfo::StaticStruct()
 {
-	if (!Z_Registration_Info_UScriptStruct_FScannedAssetInfo.OuterSingleton)
+	if (!Z_Registration_Info_UScriptStruct_ScannedAssetInfo.OuterSingleton)
 	{
-		Z_Registration_Info_UScriptStruct_FScannedAssetInfo.OuterSingleton = GetStaticStruct(Z_Construct_UScriptStruct_FScannedAssetInfo, (UObject*)Z_Construct_UPackage__Script_NeoAi(), TEXT("ScannedAssetInfo"));
+		Z_Registration_Info_UScriptStruct_ScannedAssetInfo.OuterSingleton = GetStaticStruct(Z_Construct_UScriptStruct_FScannedAssetInfo, (UObject*)Z_Construct_UPackage__Script_NeoAi(), TEXT("ScannedAssetInfo"));
 	}
-	return Z_Registration_Info_UScriptStruct_FScannedAssetInfo.OuterSingleton;
+	return Z_Registration_Info_UScriptStruct_ScannedAssetInfo.OuterSingleton;
+}
+template<> NEOAI_API UScriptStruct* StaticStruct<FScannedAssetInfo>()
+{
+	return FScannedAssetInfo::StaticStruct();
 }
 struct Z_Construct_UScriptStruct_FScannedAssetInfo_Statics
 {
@@ -386,28 +400,27 @@ const UECodeGen_Private::FStructParams Z_Construct_UScriptStruct_FScannedAssetIn
 };
 UScriptStruct* Z_Construct_UScriptStruct_FScannedAssetInfo()
 {
-	if (!Z_Registration_Info_UScriptStruct_FScannedAssetInfo.InnerSingleton)
+	if (!Z_Registration_Info_UScriptStruct_ScannedAssetInfo.InnerSingleton)
 	{
-		UECodeGen_Private::ConstructUScriptStruct(Z_Registration_Info_UScriptStruct_FScannedAssetInfo.InnerSingleton, Z_Construct_UScriptStruct_FScannedAssetInfo_Statics::StructParams);
+		UECodeGen_Private::ConstructUScriptStruct(Z_Registration_Info_UScriptStruct_ScannedAssetInfo.InnerSingleton, Z_Construct_UScriptStruct_FScannedAssetInfo_Statics::StructParams);
 	}
-	return Z_Registration_Info_UScriptStruct_FScannedAssetInfo.InnerSingleton;
+	return Z_Registration_Info_UScriptStruct_ScannedAssetInfo.InnerSingleton;
 }
-// ********** End ScriptStruct FScannedAssetInfo ***************************************************
+// End ScriptStruct FScannedAssetInfo
 
-// ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h__Script_NeoAi_Statics
+// Begin Registration
+struct Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_4_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h_Statics
 {
 	static constexpr FStructRegisterCompiledInInfo ScriptStructInfo[] = {
-		{ FFieldInfo::StaticStruct, Z_Construct_UScriptStruct_FFieldInfo_Statics::NewStructOps, TEXT("FieldInfo"), &Z_Registration_Info_UScriptStruct_FFieldInfo, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FFieldInfo), 2118356919U) },
-		{ FEnumValueInfo::StaticStruct, Z_Construct_UScriptStruct_FEnumValueInfo_Statics::NewStructOps, TEXT("EnumValueInfo"), &Z_Registration_Info_UScriptStruct_FEnumValueInfo, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FEnumValueInfo), 43787736U) },
-		{ FDataTableRowInfo::StaticStruct, Z_Construct_UScriptStruct_FDataTableRowInfo_Statics::NewStructOps, TEXT("DataTableRowInfo"), &Z_Registration_Info_UScriptStruct_FDataTableRowInfo, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FDataTableRowInfo), 1691446758U) },
-		{ FScannedAssetInfo::StaticStruct, Z_Construct_UScriptStruct_FScannedAssetInfo_Statics::NewStructOps, TEXT("ScannedAssetInfo"), &Z_Registration_Info_UScriptStruct_FScannedAssetInfo, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FScannedAssetInfo), 1462876276U) },
+		{ FFieldInfo::StaticStruct, Z_Construct_UScriptStruct_FFieldInfo_Statics::NewStructOps, TEXT("FieldInfo"), &Z_Registration_Info_UScriptStruct_FieldInfo, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FFieldInfo), 863412653U) },
+		{ FEnumValueInfo::StaticStruct, Z_Construct_UScriptStruct_FEnumValueInfo_Statics::NewStructOps, TEXT("EnumValueInfo"), &Z_Registration_Info_UScriptStruct_EnumValueInfo, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FEnumValueInfo), 1487585109U) },
+		{ FDataTableRowInfo::StaticStruct, Z_Construct_UScriptStruct_FDataTableRowInfo_Statics::NewStructOps, TEXT("DataTableRowInfo"), &Z_Registration_Info_UScriptStruct_DataTableRowInfo, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FDataTableRowInfo), 1927865032U) },
+		{ FScannedAssetInfo::StaticStruct, Z_Construct_UScriptStruct_FScannedAssetInfo_Statics::NewStructOps, TEXT("ScannedAssetInfo"), &Z_Registration_Info_UScriptStruct_ScannedAssetInfo, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FScannedAssetInfo), 1253813980U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h__Script_NeoAi_2687290930(TEXT("/Script/NeoAi"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_4_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h_198129414(TEXT("/Script/NeoAi"),
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h__Script_NeoAi_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h__Script_NeoAi_Statics::ScriptStructInfo),
+	Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_4_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_4_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_DataStructure_DataStructureToolsCore_h_Statics::ScriptStructInfo),
 	nullptr, 0);
-// ********** End Registration *********************************************************************
-
+// End Registration
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

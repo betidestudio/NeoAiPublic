@@ -5,51 +5,25 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Tools/NeoAiToolRegistry.h"
-
+#include "NeoAi/Public/Tools/NeoAiToolRegistry.h"
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
-
 void EmptyLinkFunctionForGeneratedCodeNeoAiToolRegistry() {}
 
-// ********** Begin Cross Module References ********************************************************
+// Begin Cross Module References
 ENGINE_API UClass* Z_Construct_UClass_UEngineSubsystem();
 NEOAI_API UClass* Z_Construct_UClass_UNeoAiToolRegistry();
 NEOAI_API UClass* Z_Construct_UClass_UNeoAiToolRegistry_NoRegister();
 UPackage* Z_Construct_UPackage__Script_NeoAi();
-// ********** End Cross Module References **********************************************************
+// End Cross Module References
 
-// ********** Begin Class UNeoAiToolRegistry *******************************************************
+// Begin Class UNeoAiToolRegistry
 void UNeoAiToolRegistry::StaticRegisterNativesUNeoAiToolRegistry()
 {
 }
-FClassRegistrationInfo Z_Registration_Info_UClass_UNeoAiToolRegistry;
-UClass* UNeoAiToolRegistry::GetPrivateStaticClass()
-{
-	using TClass = UNeoAiToolRegistry;
-	if (!Z_Registration_Info_UClass_UNeoAiToolRegistry.InnerSingleton)
-	{
-		GetPrivateStaticClassBody(
-			StaticPackage(),
-			TEXT("NeoAiToolRegistry"),
-			Z_Registration_Info_UClass_UNeoAiToolRegistry.InnerSingleton,
-			StaticRegisterNativesUNeoAiToolRegistry,
-			sizeof(TClass),
-			alignof(TClass),
-			TClass::StaticClassFlags,
-			TClass::StaticClassCastFlags(),
-			TClass::StaticConfigName(),
-			(UClass::ClassConstructorType)InternalConstructor<TClass>,
-			(UClass::ClassVTableHelperCtorCallerType)InternalVTableHelperCtorCaller<TClass>,
-			UOBJECT_CPPCLASS_STATICFUNCTIONS_FORCLASS(TClass),
-			&TClass::Super::StaticClass,
-			&TClass::WithinClass::StaticClass
-		);
-	}
-	return Z_Registration_Info_UClass_UNeoAiToolRegistry.InnerSingleton;
-}
+IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UNeoAiToolRegistry);
 UClass* Z_Construct_UClass_UNeoAiToolRegistry_NoRegister()
 {
-	return UNeoAiToolRegistry::GetPrivateStaticClass();
+	return UNeoAiToolRegistry::StaticClass();
 }
 struct Z_Construct_UClass_UNeoAiToolRegistry_Statics
 {
@@ -95,22 +69,25 @@ UClass* Z_Construct_UClass_UNeoAiToolRegistry()
 	}
 	return Z_Registration_Info_UClass_UNeoAiToolRegistry.OuterSingleton;
 }
+template<> NEOAI_API UClass* StaticClass<UNeoAiToolRegistry>()
+{
+	return UNeoAiToolRegistry::StaticClass();
+}
 UNeoAiToolRegistry::UNeoAiToolRegistry() {}
 DEFINE_VTABLE_PTR_HELPER_CTOR(UNeoAiToolRegistry);
 UNeoAiToolRegistry::~UNeoAiToolRegistry() {}
-// ********** End Class UNeoAiToolRegistry *********************************************************
+// End Class UNeoAiToolRegistry
 
-// ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h__Script_NeoAi_Statics
+// Begin Registration
+struct Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_4_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UNeoAiToolRegistry, UNeoAiToolRegistry::StaticClass, TEXT("UNeoAiToolRegistry"), &Z_Registration_Info_UClass_UNeoAiToolRegistry, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UNeoAiToolRegistry), 2367007037U) },
+		{ Z_Construct_UClass_UNeoAiToolRegistry, UNeoAiToolRegistry::StaticClass, TEXT("UNeoAiToolRegistry"), &Z_Registration_Info_UClass_UNeoAiToolRegistry, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UNeoAiToolRegistry), 11236888U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h__Script_NeoAi_2235939416(TEXT("/Script/NeoAi"),
-	Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h__Script_NeoAi_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h__Script_NeoAi_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_4_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_3052531314(TEXT("/Script/NeoAi"),
+	Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_4_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_4_HostProject_Plugins_NeoAi_Source_NeoAi_Public_Tools_NeoAiToolRegistry_h_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
-// ********** End Registration *********************************************************************
-
+// End Registration
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

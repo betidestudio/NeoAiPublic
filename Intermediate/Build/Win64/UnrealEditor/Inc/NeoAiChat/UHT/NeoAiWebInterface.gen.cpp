@@ -5,21 +5,19 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "NeoAiWebInterface.h"
-
+#include "NeoAiChat/Public/NeoAiWebInterface.h"
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
-
 void EmptyLinkFunctionForGeneratedCodeNeoAiWebInterface() {}
 
-// ********** Begin Cross Module References ********************************************************
+// Begin Cross Module References
 COREUOBJECT_API UClass* Z_Construct_UClass_UObject();
 NEOAICHAT_API UClass* Z_Construct_UClass_UNeoAiWebInterface();
 NEOAICHAT_API UClass* Z_Construct_UClass_UNeoAiWebInterface_NoRegister();
 NEOAICHAT_API UEnum* Z_Construct_UEnum_NeoAiChat_EAgentType();
 UPackage* Z_Construct_UPackage__Script_NeoAiChat();
-// ********** End Cross Module References **********************************************************
+// End Cross Module References
 
-// ********** Begin Enum EAgentType ****************************************************************
+// Begin Enum EAgentType
 static FEnumRegistrationInfo Z_Registration_Info_UEnum_EAgentType;
 static UEnum* EAgentType_StaticEnum()
 {
@@ -37,6 +35,7 @@ struct Z_Construct_UEnum_NeoAiChat_EAgentType_Statics
 {
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Enum_MetaDataParams[] = {
+		{ "Animation.Name", "EAgentType::Animation" },
 		{ "AnimationBlueprint.Name", "EAgentType::AnimationBlueprint" },
 		{ "AnimationGeneration.Name", "EAgentType::AnimationGeneration" },
 		{ "Auto.Name", "EAgentType::Auto" },
@@ -86,6 +85,7 @@ struct Z_Construct_UEnum_NeoAiChat_EAgentType_Statics
 		{ "EAgentType::EditorPreferences", (int64)EAgentType::EditorPreferences },
 		{ "EAgentType::AnimationGeneration", (int64)EAgentType::AnimationGeneration },
 		{ "EAgentType::AnimationBlueprint", (int64)EAgentType::AnimationBlueprint },
+		{ "EAgentType::Animation", (int64)EAgentType::Animation },
 		{ "EAgentType::Niagara", (int64)EAgentType::Niagara },
 		{ "EAgentType::Sound", (int64)EAgentType::Sound },
 		{ "EAgentType::Cinematics", (int64)EAgentType::Cinematics },
@@ -113,9 +113,9 @@ UEnum* Z_Construct_UEnum_NeoAiChat_EAgentType()
 	}
 	return Z_Registration_Info_UEnum_EAgentType.InnerSingleton;
 }
-// ********** End Enum EAgentType ******************************************************************
+// End Enum EAgentType
 
-// ********** Begin Class UNeoAiWebInterface Function CancelStream *********************************
+// Begin Class UNeoAiWebInterface Function CancelStream
 struct Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics
 {
 	struct NeoAiWebInterface_eventCancelStream_Parms
@@ -146,7 +146,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::NewProp_Reason,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "CancelStream", Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::NeoAiWebInterface_eventCancelStream_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "CancelStream", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::NeoAiWebInterface_eventCancelStream_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_CancelStream_Statics::NeoAiWebInterface_eventCancelStream_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_CancelStream()
 {
@@ -166,9 +166,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execCancelStream)
 	P_THIS->CancelStream(Z_Param_ConversationId,Z_Param_Reason);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function CancelStream ***********************************
+// End Class UNeoAiWebInterface Function CancelStream
 
-// ********** Begin Class UNeoAiWebInterface Function ClearChat ************************************
+// Begin Class UNeoAiWebInterface Function ClearChat
 struct Z_Construct_UFunction_UNeoAiWebInterface_ClearChat_Statics
 {
 #if WITH_METADATA
@@ -178,7 +178,7 @@ struct Z_Construct_UFunction_UNeoAiWebInterface_ClearChat_Statics
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FFunctionParams FuncParams;
 };
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_ClearChat_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "ClearChat", nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_ClearChat_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_ClearChat_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_ClearChat_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "ClearChat", nullptr, nullptr, nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_ClearChat_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_ClearChat_Statics::Function_MetaDataParams) };
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_ClearChat()
 {
 	static UFunction* ReturnFunction = nullptr;
@@ -195,9 +195,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execClearChat)
 	P_THIS->ClearChat();
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function ClearChat **************************************
+// End Class UNeoAiWebInterface Function ClearChat
 
-// ********** Begin Class UNeoAiWebInterface Function ConnectToWebSocket ***************************
+// Begin Class UNeoAiWebInterface Function ConnectToWebSocket
 struct Z_Construct_UFunction_UNeoAiWebInterface_ConnectToWebSocket_Statics
 {
 #if WITH_METADATA
@@ -209,7 +209,7 @@ struct Z_Construct_UFunction_UNeoAiWebInterface_ConnectToWebSocket_Statics
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FFunctionParams FuncParams;
 };
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_ConnectToWebSocket_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "ConnectToWebSocket", nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_ConnectToWebSocket_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_ConnectToWebSocket_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_ConnectToWebSocket_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "ConnectToWebSocket", nullptr, nullptr, nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_ConnectToWebSocket_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_ConnectToWebSocket_Statics::Function_MetaDataParams) };
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_ConnectToWebSocket()
 {
 	static UFunction* ReturnFunction = nullptr;
@@ -226,9 +226,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execConnectToWebSocket)
 	P_THIS->ConnectToWebSocket();
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function ConnectToWebSocket *****************************
+// End Class UNeoAiWebInterface Function ConnectToWebSocket
 
-// ********** Begin Class UNeoAiWebInterface Function DeleteAllConversations ***********************
+// Begin Class UNeoAiWebInterface Function DeleteAllConversations
 struct Z_Construct_UFunction_UNeoAiWebInterface_DeleteAllConversations_Statics
 {
 #if WITH_METADATA
@@ -238,7 +238,7 @@ struct Z_Construct_UFunction_UNeoAiWebInterface_DeleteAllConversations_Statics
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FFunctionParams FuncParams;
 };
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_DeleteAllConversations_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "DeleteAllConversations", nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_DeleteAllConversations_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_DeleteAllConversations_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_DeleteAllConversations_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "DeleteAllConversations", nullptr, nullptr, nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_DeleteAllConversations_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_DeleteAllConversations_Statics::Function_MetaDataParams) };
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_DeleteAllConversations()
 {
 	static UFunction* ReturnFunction = nullptr;
@@ -255,9 +255,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execDeleteAllConversations)
 	P_THIS->DeleteAllConversations();
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function DeleteAllConversations *************************
+// End Class UNeoAiWebInterface Function DeleteAllConversations
 
-// ********** Begin Class UNeoAiWebInterface Function DeleteConversation ***************************
+// Begin Class UNeoAiWebInterface Function DeleteConversation
 struct Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics
 {
 	struct NeoAiWebInterface_eventDeleteConversation_Parms
@@ -281,7 +281,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::NewProp_ConversationId,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "DeleteConversation", Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::NeoAiWebInterface_eventDeleteConversation_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "DeleteConversation", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::NeoAiWebInterface_eventDeleteConversation_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation_Statics::NeoAiWebInterface_eventDeleteConversation_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation()
 {
@@ -300,9 +300,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execDeleteConversation)
 	P_THIS->DeleteConversation(Z_Param_ConversationId);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function DeleteConversation *****************************
+// End Class UNeoAiWebInterface Function DeleteConversation
 
-// ********** Begin Class UNeoAiWebInterface Function ExtractBlueprintData *************************
+// Begin Class UNeoAiWebInterface Function ExtractBlueprintData
 struct Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics
 {
 	struct NeoAiWebInterface_eventExtractBlueprintData_Parms
@@ -332,7 +332,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::NewProp_ReturnValue,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "ExtractBlueprintData", Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::NeoAiWebInterface_eventExtractBlueprintData_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "ExtractBlueprintData", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::NeoAiWebInterface_eventExtractBlueprintData_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData_Statics::NeoAiWebInterface_eventExtractBlueprintData_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData()
 {
@@ -351,9 +351,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execExtractBlueprintData)
 	*(FString*)Z_Param__Result=P_THIS->ExtractBlueprintData(Z_Param_ContextId);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function ExtractBlueprintData ***************************
+// End Class UNeoAiWebInterface Function ExtractBlueprintData
 
-// ********** Begin Class UNeoAiWebInterface Function ExtractNodeData ******************************
+// Begin Class UNeoAiWebInterface Function ExtractNodeData
 struct Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics
 {
 	struct NeoAiWebInterface_eventExtractNodeData_Parms
@@ -383,7 +383,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::NewProp_ReturnValue,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "ExtractNodeData", Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::NeoAiWebInterface_eventExtractNodeData_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "ExtractNodeData", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::NeoAiWebInterface_eventExtractNodeData_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData_Statics::NeoAiWebInterface_eventExtractNodeData_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData()
 {
@@ -402,9 +402,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execExtractNodeData)
 	*(FString*)Z_Param__Result=P_THIS->ExtractNodeData(Z_Param_ContextId);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function ExtractNodeData ********************************
+// End Class UNeoAiWebInterface Function ExtractNodeData
 
-// ********** Begin Class UNeoAiWebInterface Function FocusBlueprint *******************************
+// Begin Class UNeoAiWebInterface Function FocusBlueprint
 struct Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics
 {
 	struct NeoAiWebInterface_eventFocusBlueprint_Parms
@@ -430,7 +430,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::NewProp_ContextId,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "FocusBlueprint", Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::NeoAiWebInterface_eventFocusBlueprint_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "FocusBlueprint", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::NeoAiWebInterface_eventFocusBlueprint_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint_Statics::NeoAiWebInterface_eventFocusBlueprint_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint()
 {
@@ -449,9 +449,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execFocusBlueprint)
 	P_THIS->FocusBlueprint(Z_Param_ContextId);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function FocusBlueprint *********************************
+// End Class UNeoAiWebInterface Function FocusBlueprint
 
-// ********** Begin Class UNeoAiWebInterface Function FocusNode ************************************
+// Begin Class UNeoAiWebInterface Function FocusNode
 struct Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics
 {
 	struct NeoAiWebInterface_eventFocusNode_Parms
@@ -477,7 +477,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::NewProp_ContextId,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "FocusNode", Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::NeoAiWebInterface_eventFocusNode_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "FocusNode", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::NeoAiWebInterface_eventFocusNode_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_FocusNode_Statics::NeoAiWebInterface_eventFocusNode_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_FocusNode()
 {
@@ -496,9 +496,102 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execFocusNode)
 	P_THIS->FocusNode(Z_Param_ContextId);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function FocusNode **************************************
+// End Class UNeoAiWebInterface Function FocusNode
 
-// ********** Begin Class UNeoAiWebInterface Function GetBlueprints ********************************
+// Begin Class UNeoAiWebInterface Function GatherSmartContext
+struct Z_Construct_UFunction_UNeoAiWebInterface_GatherSmartContext_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "/** Intelligently gather context from current Blueprint editor state */" },
+		{ "ModuleRelativePath", "Public/NeoAiWebInterface.h" },
+		{ "ToolTip", "Intelligently gather context from current Blueprint editor state" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_GatherSmartContext_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "GatherSmartContext", nullptr, nullptr, nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GatherSmartContext_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_GatherSmartContext_Statics::Function_MetaDataParams) };
+UFunction* Z_Construct_UFunction_UNeoAiWebInterface_GatherSmartContext()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UNeoAiWebInterface_GatherSmartContext_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UNeoAiWebInterface::execGatherSmartContext)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->GatherSmartContext();
+	P_NATIVE_END;
+}
+// End Class UNeoAiWebInterface Function GatherSmartContext
+
+// Begin Class UNeoAiWebInterface Function GetApiKey
+struct Z_Construct_UFunction_UNeoAiWebInterface_GetApiKey_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "/** Get API key from settings and send to hosted website via JavaScript */" },
+		{ "ModuleRelativePath", "Public/NeoAiWebInterface.h" },
+		{ "ToolTip", "Get API key from settings and send to hosted website via JavaScript" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_GetApiKey_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "GetApiKey", nullptr, nullptr, nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetApiKey_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_GetApiKey_Statics::Function_MetaDataParams) };
+UFunction* Z_Construct_UFunction_UNeoAiWebInterface_GetApiKey()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UNeoAiWebInterface_GetApiKey_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UNeoAiWebInterface::execGetApiKey)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->GetApiKey();
+	P_NATIVE_END;
+}
+// End Class UNeoAiWebInterface Function GetApiKey
+
+// Begin Class UNeoAiWebInterface Function GetApiKeyAndProject
+struct Z_Construct_UFunction_UNeoAiWebInterface_GetApiKeyAndProject_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "/** Get API key and project ID from settings and send to hosted website via JavaScript */" },
+		{ "ModuleRelativePath", "Public/NeoAiWebInterface.h" },
+		{ "ToolTip", "Get API key and project ID from settings and send to hosted website via JavaScript" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_GetApiKeyAndProject_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "GetApiKeyAndProject", nullptr, nullptr, nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetApiKeyAndProject_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_GetApiKeyAndProject_Statics::Function_MetaDataParams) };
+UFunction* Z_Construct_UFunction_UNeoAiWebInterface_GetApiKeyAndProject()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UNeoAiWebInterface_GetApiKeyAndProject_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UNeoAiWebInterface::execGetApiKeyAndProject)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->GetApiKeyAndProject();
+	P_NATIVE_END;
+}
+// End Class UNeoAiWebInterface Function GetApiKeyAndProject
+
+// Begin Class UNeoAiWebInterface Function GetBlueprints
 struct Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics
 {
 	struct NeoAiWebInterface_eventGetBlueprints_Parms
@@ -522,7 +615,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::NewProp_ReturnValue,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "GetBlueprints", Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::NeoAiWebInterface_eventGetBlueprints_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "GetBlueprints", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::NeoAiWebInterface_eventGetBlueprints_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints_Statics::NeoAiWebInterface_eventGetBlueprints_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints()
 {
@@ -540,9 +633,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execGetBlueprints)
 	*(TArray<FString>*)Z_Param__Result=P_THIS->GetBlueprints();
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function GetBlueprints **********************************
+// End Class UNeoAiWebInterface Function GetBlueprints
 
-// ********** Begin Class UNeoAiWebInterface Function GetBlueprintsCallback ************************
+// Begin Class UNeoAiWebInterface Function GetBlueprintsCallback
 struct Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprintsCallback_Statics
 {
 #if WITH_METADATA
@@ -552,7 +645,7 @@ struct Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprintsCallback_Statics
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FFunctionParams FuncParams;
 };
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprintsCallback_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "GetBlueprintsCallback", nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprintsCallback_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprintsCallback_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprintsCallback_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "GetBlueprintsCallback", nullptr, nullptr, nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprintsCallback_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprintsCallback_Statics::Function_MetaDataParams) };
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprintsCallback()
 {
 	static UFunction* ReturnFunction = nullptr;
@@ -569,9 +662,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execGetBlueprintsCallback)
 	P_THIS->GetBlueprintsCallback();
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function GetBlueprintsCallback **************************
+// End Class UNeoAiWebInterface Function GetBlueprintsCallback
 
-// ********** Begin Class UNeoAiWebInterface Function GetInitialMessages ***************************
+// Begin Class UNeoAiWebInterface Function GetInitialMessages
 struct Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics
 {
 	struct NeoAiWebInterface_eventGetInitialMessages_Parms
@@ -592,7 +685,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::NewProp_ReturnValue,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "GetInitialMessages", Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::NeoAiWebInterface_eventGetInitialMessages_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "GetInitialMessages", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::NeoAiWebInterface_eventGetInitialMessages_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages_Statics::NeoAiWebInterface_eventGetInitialMessages_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages()
 {
@@ -610,9 +703,100 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execGetInitialMessages)
 	*(FString*)Z_Param__Result=P_THIS->GetInitialMessages();
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function GetInitialMessages *****************************
+// End Class UNeoAiWebInterface Function GetInitialMessages
 
-// ********** Begin Class UNeoAiWebInterface Function IsWebSocketConnected *************************
+// Begin Class UNeoAiWebInterface Function GetPluginVersion
+struct Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion_Statics
+{
+	struct NeoAiWebInterface_eventGetPluginVersion_Parms
+	{
+		FString ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "/** Get plugin version */" },
+		{ "ModuleRelativePath", "Public/NeoAiWebInterface.h" },
+		{ "ToolTip", "Get plugin version" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(NeoAiWebInterface_eventGetPluginVersion_Parms, ReturnValue), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "GetPluginVersion", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion_Statics::NeoAiWebInterface_eventGetPluginVersion_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion_Statics::NeoAiWebInterface_eventGetPluginVersion_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UNeoAiWebInterface::execGetPluginVersion)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(FString*)Z_Param__Result=P_THIS->GetPluginVersion();
+	P_NATIVE_END;
+}
+// End Class UNeoAiWebInterface Function GetPluginVersion
+
+// Begin Class UNeoAiWebInterface Function IsInUnrealEngine
+struct Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics
+{
+	struct NeoAiWebInterface_eventIsInUnrealEngine_Parms
+	{
+		bool ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "/** Check if running in UE5 (always returns true for this interface) */" },
+		{ "ModuleRelativePath", "Public/NeoAiWebInterface.h" },
+		{ "ToolTip", "Check if running in UE5 (always returns true for this interface)" },
+	};
+#endif // WITH_METADATA
+	static void NewProp_ReturnValue_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+void Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics::NewProp_ReturnValue_SetBit(void* Obj)
+{
+	((NeoAiWebInterface_eventIsInUnrealEngine_Parms*)Obj)->ReturnValue = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(NeoAiWebInterface_eventIsInUnrealEngine_Parms), &Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics::NewProp_ReturnValue_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "IsInUnrealEngine", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics::NeoAiWebInterface_eventIsInUnrealEngine_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x40020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics::NeoAiWebInterface_eventIsInUnrealEngine_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UNeoAiWebInterface::execIsInUnrealEngine)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(bool*)Z_Param__Result=P_THIS->IsInUnrealEngine();
+	P_NATIVE_END;
+}
+// End Class UNeoAiWebInterface Function IsInUnrealEngine
+
+// Begin Class UNeoAiWebInterface Function IsWebSocketConnected
 struct Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics
 {
 	struct NeoAiWebInterface_eventIsWebSocketConnected_Parms
@@ -640,7 +824,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::NewProp_ReturnValue,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "IsWebSocketConnected", Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::NeoAiWebInterface_eventIsWebSocketConnected_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x40020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "IsWebSocketConnected", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::NeoAiWebInterface_eventIsWebSocketConnected_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x40020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected_Statics::NeoAiWebInterface_eventIsWebSocketConnected_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected()
 {
@@ -658,9 +842,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execIsWebSocketConnected)
 	*(bool*)Z_Param__Result=P_THIS->IsWebSocketConnected();
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function IsWebSocketConnected ***************************
+// End Class UNeoAiWebInterface Function IsWebSocketConnected
 
-// ********** Begin Class UNeoAiWebInterface Function LoadConversation *****************************
+// Begin Class UNeoAiWebInterface Function LoadConversation
 struct Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics
 {
 	struct NeoAiWebInterface_eventLoadConversation_Parms
@@ -684,7 +868,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::NewProp_ConversationId,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "LoadConversation", Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::NeoAiWebInterface_eventLoadConversation_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "LoadConversation", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::NeoAiWebInterface_eventLoadConversation_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation_Statics::NeoAiWebInterface_eventLoadConversation_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation()
 {
@@ -703,9 +887,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execLoadConversation)
 	P_THIS->LoadConversation(Z_Param_ConversationId);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function LoadConversation *******************************
+// End Class UNeoAiWebInterface Function LoadConversation
 
-// ********** Begin Class UNeoAiWebInterface Function LoadConversations ****************************
+// Begin Class UNeoAiWebInterface Function LoadConversations
 struct Z_Construct_UFunction_UNeoAiWebInterface_LoadConversations_Statics
 {
 #if WITH_METADATA
@@ -717,7 +901,7 @@ struct Z_Construct_UFunction_UNeoAiWebInterface_LoadConversations_Statics
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FFunctionParams FuncParams;
 };
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_LoadConversations_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "LoadConversations", nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_LoadConversations_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_LoadConversations_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_LoadConversations_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "LoadConversations", nullptr, nullptr, nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_LoadConversations_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_LoadConversations_Statics::Function_MetaDataParams) };
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_LoadConversations()
 {
 	static UFunction* ReturnFunction = nullptr;
@@ -734,9 +918,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execLoadConversations)
 	P_THIS->LoadConversations();
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function LoadConversations ******************************
+// End Class UNeoAiWebInterface Function LoadConversations
 
-// ********** Begin Class UNeoAiWebInterface Function LoadSetting **********************************
+// Begin Class UNeoAiWebInterface Function LoadSetting
 struct Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics
 {
 	struct NeoAiWebInterface_eventLoadSetting_Parms
@@ -766,7 +950,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::NewProp_ReturnValue,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "LoadSetting", Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::NeoAiWebInterface_eventLoadSetting_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "LoadSetting", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::NeoAiWebInterface_eventLoadSetting_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting_Statics::NeoAiWebInterface_eventLoadSetting_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting()
 {
@@ -785,9 +969,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execLoadSetting)
 	*(FString*)Z_Param__Result=P_THIS->LoadSetting(Z_Param_Key);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function LoadSetting ************************************
+// End Class UNeoAiWebInterface Function LoadSetting
 
-// ********** Begin Class UNeoAiWebInterface Function LoadUserData *********************************
+// Begin Class UNeoAiWebInterface Function LoadUserData
 struct Z_Construct_UFunction_UNeoAiWebInterface_LoadUserData_Statics
 {
 #if WITH_METADATA
@@ -797,7 +981,7 @@ struct Z_Construct_UFunction_UNeoAiWebInterface_LoadUserData_Statics
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FFunctionParams FuncParams;
 };
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_LoadUserData_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "LoadUserData", nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_LoadUserData_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_LoadUserData_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_LoadUserData_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "LoadUserData", nullptr, nullptr, nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_LoadUserData_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_LoadUserData_Statics::Function_MetaDataParams) };
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_LoadUserData()
 {
 	static UFunction* ReturnFunction = nullptr;
@@ -814,9 +998,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execLoadUserData)
 	P_THIS->LoadUserData();
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function LoadUserData ***********************************
+// End Class UNeoAiWebInterface Function LoadUserData
 
-// ********** Begin Class UNeoAiWebInterface Function OnAllConversationsDeleted ********************
+// Begin Class UNeoAiWebInterface Function OnAllConversationsDeleted
 struct Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics
 {
 	struct NeoAiWebInterface_eventOnAllConversationsDeleted_Parms
@@ -837,7 +1021,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::NewProp_DeletedCount,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OnAllConversationsDeleted", Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::NeoAiWebInterface_eventOnAllConversationsDeleted_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00040401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OnAllConversationsDeleted", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::NeoAiWebInterface_eventOnAllConversationsDeleted_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00040401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted_Statics::NeoAiWebInterface_eventOnAllConversationsDeleted_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted()
 {
@@ -856,9 +1040,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execOnAllConversationsDeleted)
 	P_THIS->OnAllConversationsDeleted(Z_Param_DeletedCount);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function OnAllConversationsDeleted **********************
+// End Class UNeoAiWebInterface Function OnAllConversationsDeleted
 
-// ********** Begin Class UNeoAiWebInterface Function OnApiError ***********************************
+// Begin Class UNeoAiWebInterface Function OnApiError
 struct Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics
 {
 	struct NeoAiWebInterface_eventOnApiError_Parms
@@ -882,7 +1066,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::NewProp_Error,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OnApiError", Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::NeoAiWebInterface_eventOnApiError_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00040401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OnApiError", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::NeoAiWebInterface_eventOnApiError_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00040401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnApiError_Statics::NeoAiWebInterface_eventOnApiError_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_OnApiError()
 {
@@ -901,9 +1085,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execOnApiError)
 	P_THIS->OnApiError(Z_Param_Error);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function OnApiError *************************************
+// End Class UNeoAiWebInterface Function OnApiError
 
-// ********** Begin Class UNeoAiWebInterface Function OnConversationDeleted ************************
+// Begin Class UNeoAiWebInterface Function OnConversationDeleted
 struct Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics
 {
 	struct NeoAiWebInterface_eventOnConversationDeleted_Parms
@@ -927,7 +1111,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::NewProp_ConversationId,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OnConversationDeleted", Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::NeoAiWebInterface_eventOnConversationDeleted_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00040401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OnConversationDeleted", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::NeoAiWebInterface_eventOnConversationDeleted_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00040401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted_Statics::NeoAiWebInterface_eventOnConversationDeleted_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted()
 {
@@ -946,9 +1130,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execOnConversationDeleted)
 	P_THIS->OnConversationDeleted(Z_Param_ConversationId);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function OnConversationDeleted **************************
+// End Class UNeoAiWebInterface Function OnConversationDeleted
 
-// ********** Begin Class UNeoAiWebInterface Function OnConversationMessagesLoaded *****************
+// Begin Class UNeoAiWebInterface Function OnConversationMessagesLoaded
 struct Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics
 {
 	struct NeoAiWebInterface_eventOnConversationMessagesLoaded_Parms
@@ -975,7 +1159,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::NewProp_MessageIds,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OnConversationMessagesLoaded", Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::NeoAiWebInterface_eventOnConversationMessagesLoaded_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00440401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OnConversationMessagesLoaded", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::NeoAiWebInterface_eventOnConversationMessagesLoaded_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00440401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded_Statics::NeoAiWebInterface_eventOnConversationMessagesLoaded_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded()
 {
@@ -994,9 +1178,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execOnConversationMessagesLoaded)
 	P_THIS->OnConversationMessagesLoaded(Z_Param_Out_MessageIds);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function OnConversationMessagesLoaded *******************
+// End Class UNeoAiWebInterface Function OnConversationMessagesLoaded
 
-// ********** Begin Class UNeoAiWebInterface Function OnConversationsLoaded ************************
+// Begin Class UNeoAiWebInterface Function OnConversationsLoaded
 struct Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics
 {
 	struct NeoAiWebInterface_eventOnConversationsLoaded_Parms
@@ -1025,7 +1209,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::NewProp_ConversationIds,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OnConversationsLoaded", Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::NeoAiWebInterface_eventOnConversationsLoaded_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00440401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OnConversationsLoaded", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::NeoAiWebInterface_eventOnConversationsLoaded_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00440401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded_Statics::NeoAiWebInterface_eventOnConversationsLoaded_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded()
 {
@@ -1044,9 +1228,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execOnConversationsLoaded)
 	P_THIS->OnConversationsLoaded(Z_Param_Out_ConversationIds);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function OnConversationsLoaded **************************
+// End Class UNeoAiWebInterface Function OnConversationsLoaded
 
-// ********** Begin Class UNeoAiWebInterface Function OnDocumentReady ******************************
+// Begin Class UNeoAiWebInterface Function OnDocumentReady
 struct Z_Construct_UFunction_UNeoAiWebInterface_OnDocumentReady_Statics
 {
 #if WITH_METADATA
@@ -1056,7 +1240,7 @@ struct Z_Construct_UFunction_UNeoAiWebInterface_OnDocumentReady_Statics
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FFunctionParams FuncParams;
 };
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OnDocumentReady_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OnDocumentReady", nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnDocumentReady_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OnDocumentReady_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OnDocumentReady_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OnDocumentReady", nullptr, nullptr, nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OnDocumentReady_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OnDocumentReady_Statics::Function_MetaDataParams) };
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_OnDocumentReady()
 {
 	static UFunction* ReturnFunction = nullptr;
@@ -1073,9 +1257,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execOnDocumentReady)
 	P_THIS->OnDocumentReady();
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function OnDocumentReady ********************************
+// End Class UNeoAiWebInterface Function OnDocumentReady
 
-// ********** Begin Class UNeoAiWebInterface Function OpenBlueprint ********************************
+// Begin Class UNeoAiWebInterface Function OpenBlueprint
 struct Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics
 {
 	struct NeoAiWebInterface_eventOpenBlueprint_Parms
@@ -1096,7 +1280,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::NewProp_BlueprintPath,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OpenBlueprint", Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::NeoAiWebInterface_eventOpenBlueprint_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OpenBlueprint", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::NeoAiWebInterface_eventOpenBlueprint_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint_Statics::NeoAiWebInterface_eventOpenBlueprint_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint()
 {
@@ -1115,9 +1299,64 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execOpenBlueprint)
 	P_THIS->OpenBlueprint(Z_Param_BlueprintPath);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function OpenBlueprint **********************************
+// End Class UNeoAiWebInterface Function OpenBlueprint
 
-// ********** Begin Class UNeoAiWebInterface Function OpenExternalUrl ******************************
+// Begin Class UNeoAiWebInterface Function OpenContextMenu
+struct Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics
+{
+	struct NeoAiWebInterface_eventOpenContextMenu_Parms
+	{
+		FString Agent;
+		FString SupportedTypes;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "/** Open context menu with filtered types based on agent */" },
+		{ "ModuleRelativePath", "Public/NeoAiWebInterface.h" },
+		{ "ToolTip", "Open context menu with filtered types based on agent" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Agent_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_SupportedTypes_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Agent;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_SupportedTypes;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics::NewProp_Agent = { "Agent", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(NeoAiWebInterface_eventOpenContextMenu_Parms, Agent), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Agent_MetaData), NewProp_Agent_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics::NewProp_SupportedTypes = { "SupportedTypes", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(NeoAiWebInterface_eventOpenContextMenu_Parms, SupportedTypes), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_SupportedTypes_MetaData), NewProp_SupportedTypes_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics::NewProp_Agent,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics::NewProp_SupportedTypes,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OpenContextMenu", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics::NeoAiWebInterface_eventOpenContextMenu_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics::NeoAiWebInterface_eventOpenContextMenu_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UNeoAiWebInterface::execOpenContextMenu)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_Agent);
+	P_GET_PROPERTY(FStrProperty,Z_Param_SupportedTypes);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->OpenContextMenu(Z_Param_Agent,Z_Param_SupportedTypes);
+	P_NATIVE_END;
+}
+// End Class UNeoAiWebInterface Function OpenContextMenu
+
+// Begin Class UNeoAiWebInterface Function OpenExternalUrl
 struct Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics
 {
 	struct NeoAiWebInterface_eventOpenExternalUrl_Parms
@@ -1143,7 +1382,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::NewProp_Url,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OpenExternalUrl", Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::NeoAiWebInterface_eventOpenExternalUrl_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "OpenExternalUrl", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::NeoAiWebInterface_eventOpenExternalUrl_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl_Statics::NeoAiWebInterface_eventOpenExternalUrl_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl()
 {
@@ -1162,9 +1401,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execOpenExternalUrl)
 	P_THIS->OpenExternalUrl(Z_Param_Url);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function OpenExternalUrl ********************************
+// End Class UNeoAiWebInterface Function OpenExternalUrl
 
-// ********** Begin Class UNeoAiWebInterface Function SaveSetting **********************************
+// Begin Class UNeoAiWebInterface Function SaveSetting
 struct Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics
 {
 	struct NeoAiWebInterface_eventSaveSetting_Parms
@@ -1197,7 +1436,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::NewProp_Value,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SaveSetting", Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::NeoAiWebInterface_eventSaveSetting_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SaveSetting", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::NeoAiWebInterface_eventSaveSetting_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting_Statics::NeoAiWebInterface_eventSaveSetting_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting()
 {
@@ -1217,9 +1456,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execSaveSetting)
 	P_THIS->SaveSetting(Z_Param_Key,Z_Param_Value);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function SaveSetting ************************************
+// End Class UNeoAiWebInterface Function SaveSetting
 
-// ********** Begin Class UNeoAiWebInterface Function SendMessage **********************************
+// Begin Class UNeoAiWebInterface Function SendMessage
 struct Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics
 {
 	struct NeoAiWebInterface_eventSendMessage_Parms
@@ -1245,7 +1484,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::NewProp_Message,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SendMessage", Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::NeoAiWebInterface_eventSendMessage_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SendMessage", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::NeoAiWebInterface_eventSendMessage_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SendMessage_Statics::NeoAiWebInterface_eventSendMessage_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_SendMessage()
 {
@@ -1264,9 +1503,64 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execSendMessage)
 	P_THIS->SendMessage(Z_Param_Message);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function SendMessage ************************************
+// End Class UNeoAiWebInterface Function SendMessage
 
-// ********** Begin Class UNeoAiWebInterface Function SendMessageWithContext ***********************
+// Begin Class UNeoAiWebInterface Function SendMessageToAPI
+struct Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics
+{
+	struct NeoAiWebInterface_eventSendMessageToAPI_Parms
+	{
+		FString Message;
+		FString CallbackFunction;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "/** Send message to hosted website API */" },
+		{ "ModuleRelativePath", "Public/NeoAiWebInterface.h" },
+		{ "ToolTip", "Send message to hosted website API" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_Message_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_CallbackFunction_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_Message;
+	static const UECodeGen_Private::FStrPropertyParams NewProp_CallbackFunction;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics::NewProp_Message = { "Message", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(NeoAiWebInterface_eventSendMessageToAPI_Parms, Message), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_Message_MetaData), NewProp_Message_MetaData) };
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics::NewProp_CallbackFunction = { "CallbackFunction", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(NeoAiWebInterface_eventSendMessageToAPI_Parms, CallbackFunction), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_CallbackFunction_MetaData), NewProp_CallbackFunction_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics::NewProp_Message,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics::NewProp_CallbackFunction,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SendMessageToAPI", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics::NeoAiWebInterface_eventSendMessageToAPI_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics::NeoAiWebInterface_eventSendMessageToAPI_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UNeoAiWebInterface::execSendMessageToAPI)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_Message);
+	P_GET_PROPERTY(FStrProperty,Z_Param_CallbackFunction);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->SendMessageToAPI(Z_Param_Message,Z_Param_CallbackFunction);
+	P_NATIVE_END;
+}
+// End Class UNeoAiWebInterface Function SendMessageToAPI
+
+// Begin Class UNeoAiWebInterface Function SendMessageWithContext
 struct Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics
 {
 	struct NeoAiWebInterface_eventSendMessageWithContext_Parms
@@ -1297,7 +1591,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::NewProp_ContextJson,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SendMessageWithContext", Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::NeoAiWebInterface_eventSendMessageWithContext_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SendMessageWithContext", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::NeoAiWebInterface_eventSendMessageWithContext_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext_Statics::NeoAiWebInterface_eventSendMessageWithContext_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext()
 {
@@ -1317,9 +1611,150 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execSendMessageWithContext)
 	P_THIS->SendMessageWithContext(Z_Param_Message,Z_Param_ContextJson);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function SendMessageWithContext *************************
+// End Class UNeoAiWebInterface Function SendMessageWithContext
 
-// ********** Begin Class UNeoAiWebInterface Function SetSelectedAgent *****************************
+// Begin Class UNeoAiWebInterface Function SendTool
+struct Z_Construct_UFunction_UNeoAiWebInterface_SendTool_Statics
+{
+	struct NeoAiWebInterface_eventSendTool_Parms
+	{
+		FString ToolRequestJson;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "/** Send tool request from frontend to UE WebSocket tool system */" },
+		{ "ModuleRelativePath", "Public/NeoAiWebInterface.h" },
+		{ "ToolTip", "Send tool request from frontend to UE WebSocket tool system" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ToolRequestJson_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_ToolRequestJson;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UNeoAiWebInterface_SendTool_Statics::NewProp_ToolRequestJson = { "ToolRequestJson", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(NeoAiWebInterface_eventSendTool_Parms, ToolRequestJson), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ToolRequestJson_MetaData), NewProp_ToolRequestJson_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAiWebInterface_SendTool_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_SendTool_Statics::NewProp_ToolRequestJson,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendTool_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SendTool_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SendTool", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_SendTool_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendTool_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SendTool_Statics::NeoAiWebInterface_eventSendTool_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SendTool_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SendTool_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SendTool_Statics::NeoAiWebInterface_eventSendTool_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UNeoAiWebInterface_SendTool()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UNeoAiWebInterface_SendTool_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UNeoAiWebInterface::execSendTool)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_ToolRequestJson);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->SendTool(Z_Param_ToolRequestJson);
+	P_NATIVE_END;
+}
+// End Class UNeoAiWebInterface Function SendTool
+
+// Begin Class UNeoAiWebInterface Function SetApiKey
+struct Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey_Statics
+{
+	struct NeoAiWebInterface_eventSetApiKey_Parms
+	{
+		FString ApiKey;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "/** Set API key in settings (for hosted website) */" },
+		{ "ModuleRelativePath", "Public/NeoAiWebInterface.h" },
+		{ "ToolTip", "Set API key in settings (for hosted website)" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ApiKey_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_ApiKey;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey_Statics::NewProp_ApiKey = { "ApiKey", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(NeoAiWebInterface_eventSetApiKey_Parms, ApiKey), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ApiKey_MetaData), NewProp_ApiKey_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey_Statics::NewProp_ApiKey,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SetApiKey", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey_Statics::NeoAiWebInterface_eventSetApiKey_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey_Statics::NeoAiWebInterface_eventSetApiKey_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UNeoAiWebInterface::execSetApiKey)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_ApiKey);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->SetApiKey(Z_Param_ApiKey);
+	P_NATIVE_END;
+}
+// End Class UNeoAiWebInterface Function SetApiKey
+
+// Begin Class UNeoAiWebInterface Function SetProjectId
+struct Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId_Statics
+{
+	struct NeoAiWebInterface_eventSetProjectId_Parms
+	{
+		FString ProjectId;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "Comment", "/** Set project ID in settings */" },
+		{ "ModuleRelativePath", "Public/NeoAiWebInterface.h" },
+		{ "ToolTip", "Set project ID in settings" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_ProjectId_MetaData[] = {
+		{ "NativeConst", "" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FStrPropertyParams NewProp_ProjectId;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FStrPropertyParams Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId_Statics::NewProp_ProjectId = { "ProjectId", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Str, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(NeoAiWebInterface_eventSetProjectId_Parms, ProjectId), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_ProjectId_MetaData), NewProp_ProjectId_MetaData) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId_Statics::NewProp_ProjectId,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SetProjectId", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId_Statics::NeoAiWebInterface_eventSetProjectId_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId_Statics::Function_MetaDataParams) };
+static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId_Statics::NeoAiWebInterface_eventSetProjectId_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(UNeoAiWebInterface::execSetProjectId)
+{
+	P_GET_PROPERTY(FStrProperty,Z_Param_ProjectId);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->SetProjectId(Z_Param_ProjectId);
+	P_NATIVE_END;
+}
+// End Class UNeoAiWebInterface Function SetProjectId
+
+// Begin Class UNeoAiWebInterface Function SetSelectedAgent
 struct Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics
 {
 	struct NeoAiWebInterface_eventSetSelectedAgent_Parms
@@ -1343,7 +1778,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::NewProp_AgentType,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SetSelectedAgent", Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::NeoAiWebInterface_eventSetSelectedAgent_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SetSelectedAgent", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::NeoAiWebInterface_eventSetSelectedAgent_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent_Statics::NeoAiWebInterface_eventSetSelectedAgent_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent()
 {
@@ -1362,9 +1797,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execSetSelectedAgent)
 	P_THIS->SetSelectedAgent(Z_Param_AgentType);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function SetSelectedAgent *******************************
+// End Class UNeoAiWebInterface Function SetSelectedAgent
 
-// ********** Begin Class UNeoAiWebInterface Function SetSelectedModel *****************************
+// Begin Class UNeoAiWebInterface Function SetSelectedModel
 struct Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics
 {
 	struct NeoAiWebInterface_eventSetSelectedModel_Parms
@@ -1388,7 +1823,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::NewProp_ModelMode,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SetSelectedModel", Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::NeoAiWebInterface_eventSetSelectedModel_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SetSelectedModel", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::NeoAiWebInterface_eventSetSelectedModel_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel_Statics::NeoAiWebInterface_eventSetSelectedModel_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel()
 {
@@ -1407,9 +1842,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execSetSelectedModel)
 	P_THIS->SetSelectedModel(Z_Param_ModelMode);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function SetSelectedModel *******************************
+// End Class UNeoAiWebInterface Function SetSelectedModel
 
-// ********** Begin Class UNeoAiWebInterface Function SetSelectedSubmode ***************************
+// Begin Class UNeoAiWebInterface Function SetSelectedSubmode
 struct Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics
 {
 	struct NeoAiWebInterface_eventSetSelectedSubmode_Parms
@@ -1433,7 +1868,7 @@ const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_UNeoAi
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::NewProp_SubmodeType,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SetSelectedSubmode", Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::NeoAiWebInterface_eventSetSelectedSubmode_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "SetSelectedSubmode", nullptr, nullptr, Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::PropPointers), sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::NeoAiWebInterface_eventSetSelectedSubmode_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::Function_MetaDataParams) };
 static_assert(sizeof(Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode_Statics::NeoAiWebInterface_eventSetSelectedSubmode_Parms) < MAX_uint16);
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode()
 {
@@ -1452,9 +1887,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execSetSelectedSubmode)
 	P_THIS->SetSelectedSubmode(Z_Param_SubmodeType);
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function SetSelectedSubmode *****************************
+// End Class UNeoAiWebInterface Function SetSelectedSubmode
 
-// ********** Begin Class UNeoAiWebInterface Function StartNewConversation *************************
+// Begin Class UNeoAiWebInterface Function StartNewConversation
 struct Z_Construct_UFunction_UNeoAiWebInterface_StartNewConversation_Statics
 {
 #if WITH_METADATA
@@ -1464,7 +1899,7 @@ struct Z_Construct_UFunction_UNeoAiWebInterface_StartNewConversation_Statics
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FFunctionParams FuncParams;
 };
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_StartNewConversation_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "StartNewConversation", nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_StartNewConversation_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_StartNewConversation_Statics::Function_MetaDataParams)},  };
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_UNeoAiWebInterface_StartNewConversation_Statics::FuncParams = { (UObject*(*)())Z_Construct_UClass_UNeoAiWebInterface, nullptr, "StartNewConversation", nullptr, nullptr, nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x00020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_UNeoAiWebInterface_StartNewConversation_Statics::Function_MetaDataParams), Z_Construct_UFunction_UNeoAiWebInterface_StartNewConversation_Statics::Function_MetaDataParams) };
 UFunction* Z_Construct_UFunction_UNeoAiWebInterface_StartNewConversation()
 {
 	static UFunction* ReturnFunction = nullptr;
@@ -1481,9 +1916,9 @@ DEFINE_FUNCTION(UNeoAiWebInterface::execStartNewConversation)
 	P_THIS->StartNewConversation();
 	P_NATIVE_END;
 }
-// ********** End Class UNeoAiWebInterface Function StartNewConversation ***************************
+// End Class UNeoAiWebInterface Function StartNewConversation
 
-// ********** Begin Class UNeoAiWebInterface *******************************************************
+// Begin Class UNeoAiWebInterface
 void UNeoAiWebInterface::StaticRegisterNativesUNeoAiWebInterface()
 {
 	UClass* Class = UNeoAiWebInterface::StaticClass();
@@ -1497,9 +1932,14 @@ void UNeoAiWebInterface::StaticRegisterNativesUNeoAiWebInterface()
 		{ "ExtractNodeData", &UNeoAiWebInterface::execExtractNodeData },
 		{ "FocusBlueprint", &UNeoAiWebInterface::execFocusBlueprint },
 		{ "FocusNode", &UNeoAiWebInterface::execFocusNode },
+		{ "GatherSmartContext", &UNeoAiWebInterface::execGatherSmartContext },
+		{ "GetApiKey", &UNeoAiWebInterface::execGetApiKey },
+		{ "GetApiKeyAndProject", &UNeoAiWebInterface::execGetApiKeyAndProject },
 		{ "GetBlueprints", &UNeoAiWebInterface::execGetBlueprints },
 		{ "GetBlueprintsCallback", &UNeoAiWebInterface::execGetBlueprintsCallback },
 		{ "GetInitialMessages", &UNeoAiWebInterface::execGetInitialMessages },
+		{ "GetPluginVersion", &UNeoAiWebInterface::execGetPluginVersion },
+		{ "IsInUnrealEngine", &UNeoAiWebInterface::execIsInUnrealEngine },
 		{ "IsWebSocketConnected", &UNeoAiWebInterface::execIsWebSocketConnected },
 		{ "LoadConversation", &UNeoAiWebInterface::execLoadConversation },
 		{ "LoadConversations", &UNeoAiWebInterface::execLoadConversations },
@@ -1512,10 +1952,15 @@ void UNeoAiWebInterface::StaticRegisterNativesUNeoAiWebInterface()
 		{ "OnConversationsLoaded", &UNeoAiWebInterface::execOnConversationsLoaded },
 		{ "OnDocumentReady", &UNeoAiWebInterface::execOnDocumentReady },
 		{ "OpenBlueprint", &UNeoAiWebInterface::execOpenBlueprint },
+		{ "OpenContextMenu", &UNeoAiWebInterface::execOpenContextMenu },
 		{ "OpenExternalUrl", &UNeoAiWebInterface::execOpenExternalUrl },
 		{ "SaveSetting", &UNeoAiWebInterface::execSaveSetting },
 		{ "SendMessage", &UNeoAiWebInterface::execSendMessage },
+		{ "SendMessageToAPI", &UNeoAiWebInterface::execSendMessageToAPI },
 		{ "SendMessageWithContext", &UNeoAiWebInterface::execSendMessageWithContext },
+		{ "SendTool", &UNeoAiWebInterface::execSendTool },
+		{ "SetApiKey", &UNeoAiWebInterface::execSetApiKey },
+		{ "SetProjectId", &UNeoAiWebInterface::execSetProjectId },
 		{ "SetSelectedAgent", &UNeoAiWebInterface::execSetSelectedAgent },
 		{ "SetSelectedModel", &UNeoAiWebInterface::execSetSelectedModel },
 		{ "SetSelectedSubmode", &UNeoAiWebInterface::execSetSelectedSubmode },
@@ -1523,34 +1968,10 @@ void UNeoAiWebInterface::StaticRegisterNativesUNeoAiWebInterface()
 	};
 	FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
 }
-FClassRegistrationInfo Z_Registration_Info_UClass_UNeoAiWebInterface;
-UClass* UNeoAiWebInterface::GetPrivateStaticClass()
-{
-	using TClass = UNeoAiWebInterface;
-	if (!Z_Registration_Info_UClass_UNeoAiWebInterface.InnerSingleton)
-	{
-		GetPrivateStaticClassBody(
-			StaticPackage(),
-			TEXT("NeoAiWebInterface"),
-			Z_Registration_Info_UClass_UNeoAiWebInterface.InnerSingleton,
-			StaticRegisterNativesUNeoAiWebInterface,
-			sizeof(TClass),
-			alignof(TClass),
-			TClass::StaticClassFlags,
-			TClass::StaticClassCastFlags(),
-			TClass::StaticConfigName(),
-			(UClass::ClassConstructorType)InternalConstructor<TClass>,
-			(UClass::ClassVTableHelperCtorCallerType)InternalVTableHelperCtorCaller<TClass>,
-			UOBJECT_CPPCLASS_STATICFUNCTIONS_FORCLASS(TClass),
-			&TClass::Super::StaticClass,
-			&TClass::WithinClass::StaticClass
-		);
-	}
-	return Z_Registration_Info_UClass_UNeoAiWebInterface.InnerSingleton;
-}
+IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(UNeoAiWebInterface);
 UClass* Z_Construct_UClass_UNeoAiWebInterface_NoRegister()
 {
-	return UNeoAiWebInterface::GetPrivateStaticClass();
+	return UNeoAiWebInterface::StaticClass();
 }
 struct Z_Construct_UClass_UNeoAiWebInterface_Statics
 {
@@ -1564,38 +1985,48 @@ struct Z_Construct_UClass_UNeoAiWebInterface_Statics
 #endif // WITH_METADATA
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_CancelStream, "CancelStream" }, // 3368280453
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_ClearChat, "ClearChat" }, // 1358542871
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_ConnectToWebSocket, "ConnectToWebSocket" }, // 2899906924
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_DeleteAllConversations, "DeleteAllConversations" }, // 1089831706
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation, "DeleteConversation" }, // 1855180372
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData, "ExtractBlueprintData" }, // 3767483245
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData, "ExtractNodeData" }, // 1497159275
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint, "FocusBlueprint" }, // 3050340710
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_FocusNode, "FocusNode" }, // 97749358
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints, "GetBlueprints" }, // 816359662
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprintsCallback, "GetBlueprintsCallback" }, // 1503340804
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages, "GetInitialMessages" }, // 624230606
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected, "IsWebSocketConnected" }, // 2451009998
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation, "LoadConversation" }, // 3354902992
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_LoadConversations, "LoadConversations" }, // 1609699961
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting, "LoadSetting" }, // 3106754026
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_LoadUserData, "LoadUserData" }, // 800455409
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted, "OnAllConversationsDeleted" }, // 3335369334
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_OnApiError, "OnApiError" }, // 4290561674
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted, "OnConversationDeleted" }, // 969712503
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded, "OnConversationMessagesLoaded" }, // 2253244263
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded, "OnConversationsLoaded" }, // 1121326192
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_OnDocumentReady, "OnDocumentReady" }, // 1870590620
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint, "OpenBlueprint" }, // 3875005739
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl, "OpenExternalUrl" }, // 797226483
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting, "SaveSetting" }, // 564165967
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_SendMessage, "SendMessage" }, // 705407900
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext, "SendMessageWithContext" }, // 1772612907
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent, "SetSelectedAgent" }, // 3876152581
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel, "SetSelectedModel" }, // 41488047
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode, "SetSelectedSubmode" }, // 578937351
-		{ &Z_Construct_UFunction_UNeoAiWebInterface_StartNewConversation, "StartNewConversation" }, // 1329720122
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_CancelStream, "CancelStream" }, // 4212750638
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_ClearChat, "ClearChat" }, // 777985518
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_ConnectToWebSocket, "ConnectToWebSocket" }, // 1035140619
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_DeleteAllConversations, "DeleteAllConversations" }, // 2367717634
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_DeleteConversation, "DeleteConversation" }, // 3410598677
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_ExtractBlueprintData, "ExtractBlueprintData" }, // 3938169705
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_ExtractNodeData, "ExtractNodeData" }, // 1403748684
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_FocusBlueprint, "FocusBlueprint" }, // 3931913156
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_FocusNode, "FocusNode" }, // 570804137
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_GatherSmartContext, "GatherSmartContext" }, // 946117876
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_GetApiKey, "GetApiKey" }, // 3679546476
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_GetApiKeyAndProject, "GetApiKeyAndProject" }, // 591798625
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprints, "GetBlueprints" }, // 258613274
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_GetBlueprintsCallback, "GetBlueprintsCallback" }, // 1903023406
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_GetInitialMessages, "GetInitialMessages" }, // 2136366418
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_GetPluginVersion, "GetPluginVersion" }, // 3886845666
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_IsInUnrealEngine, "IsInUnrealEngine" }, // 2806803738
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_IsWebSocketConnected, "IsWebSocketConnected" }, // 1426300067
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_LoadConversation, "LoadConversation" }, // 4089269809
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_LoadConversations, "LoadConversations" }, // 2706604147
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_LoadSetting, "LoadSetting" }, // 1603709128
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_LoadUserData, "LoadUserData" }, // 573149654
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_OnAllConversationsDeleted, "OnAllConversationsDeleted" }, // 1674140276
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_OnApiError, "OnApiError" }, // 956598386
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_OnConversationDeleted, "OnConversationDeleted" }, // 292913142
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_OnConversationMessagesLoaded, "OnConversationMessagesLoaded" }, // 1675905276
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_OnConversationsLoaded, "OnConversationsLoaded" }, // 471311679
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_OnDocumentReady, "OnDocumentReady" }, // 312878880
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_OpenBlueprint, "OpenBlueprint" }, // 1914082242
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_OpenContextMenu, "OpenContextMenu" }, // 1069215375
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_OpenExternalUrl, "OpenExternalUrl" }, // 1425244293
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_SaveSetting, "SaveSetting" }, // 356546663
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_SendMessage, "SendMessage" }, // 2917634719
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_SendMessageToAPI, "SendMessageToAPI" }, // 867806735
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_SendMessageWithContext, "SendMessageWithContext" }, // 4006140477
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_SendTool, "SendTool" }, // 2899788506
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_SetApiKey, "SetApiKey" }, // 3586897623
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_SetProjectId, "SetProjectId" }, // 145507675
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedAgent, "SetSelectedAgent" }, // 3706501509
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedModel, "SetSelectedModel" }, // 1676087396
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_SetSelectedSubmode, "SetSelectedSubmode" }, // 3707193656
+		{ &Z_Construct_UFunction_UNeoAiWebInterface_StartNewConversation, "StartNewConversation" }, // 569710408
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
 	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
@@ -1631,25 +2062,28 @@ UClass* Z_Construct_UClass_UNeoAiWebInterface()
 	}
 	return Z_Registration_Info_UClass_UNeoAiWebInterface.OuterSingleton;
 }
+template<> NEOAICHAT_API UClass* StaticClass<UNeoAiWebInterface>()
+{
+	return UNeoAiWebInterface::StaticClass();
+}
 UNeoAiWebInterface::UNeoAiWebInterface(const FObjectInitializer& ObjectInitializer) : Super(ObjectInitializer) {}
 DEFINE_VTABLE_PTR_HELPER_CTOR(UNeoAiWebInterface);
 UNeoAiWebInterface::~UNeoAiWebInterface() {}
-// ********** End Class UNeoAiWebInterface *********************************************************
+// End Class UNeoAiWebInterface
 
-// ********** Begin Registration *******************************************************************
-struct Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h__Script_NeoAiChat_Statics
+// Begin Registration
+struct Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_4_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_Statics
 {
 	static constexpr FEnumRegisterCompiledInInfo EnumInfo[] = {
-		{ EAgentType_StaticEnum, TEXT("EAgentType"), &Z_Registration_Info_UEnum_EAgentType, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 4280245729U) },
+		{ EAgentType_StaticEnum, TEXT("EAgentType"), &Z_Registration_Info_UEnum_EAgentType, CONSTRUCT_RELOAD_VERSION_INFO(FEnumReloadVersionInfo, 522878624U) },
 	};
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_UNeoAiWebInterface, UNeoAiWebInterface::StaticClass, TEXT("UNeoAiWebInterface"), &Z_Registration_Info_UClass_UNeoAiWebInterface, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UNeoAiWebInterface), 2619799318U) },
+		{ Z_Construct_UClass_UNeoAiWebInterface, UNeoAiWebInterface::StaticClass, TEXT("UNeoAiWebInterface"), &Z_Registration_Info_UClass_UNeoAiWebInterface, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(UNeoAiWebInterface), 403989657U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h__Script_NeoAiChat_1110596855(TEXT("/Script/NeoAiChat"),
-	Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h__Script_NeoAiChat_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h__Script_NeoAiChat_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_4_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_1436372572(TEXT("/Script/NeoAiChat"),
+	Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_4_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_4_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_Statics::ClassInfo),
 	nullptr, 0,
-	Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h__Script_NeoAiChat_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_Package_NeoAi_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h__Script_NeoAiChat_Statics::EnumInfo));
-// ********** End Registration *********************************************************************
-
+	Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_4_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_Statics::EnumInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_NeoJune_v4_Builds_5_4_HostProject_Plugins_NeoAi_Source_NeoAiChat_Public_NeoAiWebInterface_h_Statics::EnumInfo));
+// End Registration
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
